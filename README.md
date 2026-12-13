@@ -8,6 +8,8 @@ Built for the *Heads Up: Even Realities* hackathon (Crypto & DeFi · Messaging &
 
 ▶ **[Watch the demo video (2 min)](https://youtu.be/oTGkwU4cZ1o)**: every trade in it is real, on Hyperliquid testnet.
 
+> **After the hackathon:** the hosted demo server (`hypersight.fly.dev`) has been shut down, so the `hypersight.ehpk` attached to the v1.0.0 release no longer connects. To try HyperSight, run your own server (*Run it* below) and build the glasses package against your host (*Glasses package*). `pnpm e2e` runs the whole stack without any keys.
+
 | Deck | Actions | Confirm | Result |
 |---|---|---|---|
 | ![Deck](docs/media/01-deck.png) | ![Actions](docs/media/02-actions.png) | ![Confirm](docs/media/03-confirm.png) | ![Result](docs/media/04-result.png) |
